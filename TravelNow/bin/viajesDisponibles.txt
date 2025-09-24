@@ -1,0 +1,9 @@
+packageId;destination;basePrice;availableQuantity
+PK001;Paris;1200.0;5
+PK002;Tokyo;1500.0;3
+PK003;New York;1000.0;4
+PK004;Cartagena;850.0;8
+PK005;Medellín;600.0;10
+PK006;San Andrés;950.0;3
+PK007;Barcelona;1100.0;7
+PK008;Bogotá;500.0;12
